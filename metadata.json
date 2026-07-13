@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery and Dining App",
+  "description": "A complete, production-grade, mobile-responsive food delivery and dining frontend inspired by Zomato, featuring real-time state management, cart rules, checkout, and live tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
